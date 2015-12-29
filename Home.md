@@ -16,6 +16,17 @@ Although the goal is for this to be a fully fledged and profitable search engine
 
 There is currently a 30 page business plan behind this project awaiting approval by the German government but at this time that document is very much private in nature due to sensitive content and a version of it will be made public here stripped of any confidential information. Germany are highly motivated and actively seeking competitors to de-monopolise Google's griphold on the search industry. For those that don't know, Germany is dominated by Google more so than any other country on earth and even went as far as proposing introduction of legislation to break up Google. As of yet this has not happened but there is good support for such a venture by the German government.
 
+
+Distributed model
+
+For the purposes of testing a distributed model I was going to acquire an array of small SoC such as raspberry pi zero or C.H.I.P. super small cheap systems. This model has various ways in which it could run, for example on users devices like YACY does or on dedicated devices like a raspberry pi or C.H.I.P. The various devices have different price points and strengths and weaknesses. Availability is also a key factor with C.H.I.P. selling out very quickly and currently completely unavailable. I think we will test various avenues as feasible and available and see which prosper and which fail. We also anticipate the introduction of many new SoC type products.
+
+On the plus side the C.H.I.P. has 4GB on-chip memory where as most (or all) other devices require added storage which can easily double the cost of the whole device. The C.H.I.P. for example is $9 and also has built in wifi B/G/N so there is another saving and ease of networking/placement. Also C.H.I.P. has a fully integrated battery circuit, all you need is a 2.7 volt lithium-ion polymer battery. This might seem irrelevant to some but it is a built-in and perfectly scalable UPS system. Google also revealed using this in order to save a lot of money and improve efficiency on scaling. http://www.cnet.com/news/google-uncloaks-once-secret-server-10209580/ 
+
+One must keep in mid this is an efficiency game. And now less at the software level than the hardware level. Especially with the level of available open source software, even googles AI engine! The next step in hardware for application specific purposes will be the transistion from CPU to GPU to FPGA and finally to ASIC. This of course for very strictly routine processes such as crawling, indexing and ranking.
+
+
+ 
 ----
 
 Old information.
